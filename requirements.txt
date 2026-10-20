@@ -1,0 +1,7 @@
+
+streamlit
+groq
+tavily-python
+sentence-transformers
+pypdf
+numpy

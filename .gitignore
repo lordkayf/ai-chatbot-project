@@ -1,0 +1,31 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# API keys and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+
+# Local development files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
